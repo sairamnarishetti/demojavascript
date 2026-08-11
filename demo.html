@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Demo</title>
+  <style>
+    .product {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 30px;
+    }
+    .product img {
+      width: 300px;
+      height: 300px;
+      border-radius: 0%;
+      border: 2px solid #ccc;
+      background-color: red;
+      opacity: 0.9; /* more visible */
+    }
+    .product p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    .product button {
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .product button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Create container
+    const container = document.createElement("div");
+    container.className = "product";
+
+    // Image
+    const img = document.createElement("img");
+    img.src = "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202608/iphone-15-103527183-16x9_0.png?VersionId=MAFMuzewFt9bVfbFYjJiAscaT6xLe2sA&size=690:388";
+    container.appendChild(img);
+
+    // Description
+    const desc = document.createElement("p");
+    desc.textContent = "iPhone 15 Pro Max demo piece sale";
+    container.appendChild(desc);
+
+    // Button
+    const btn = document.createElement("button");
+    btn.textContent = "Apply Discount";
+    btn.onclick = () => {
+      console.log("Discount applied");
+      alert("Discount applied successfully!");
+    };
+    container.appendChild(btn);
+
+    // Add to body
+    document.body.appendChild(container);
+  </script>
+</body>
+</html>
